@@ -4,7 +4,7 @@ Este é um projeto de página de links pessoal, desenvolvido com foco em **Desig
 
 # Link
 
-https://maria-beatriz.onrender.com
+https://mariabeatriz.vercel.app/
 
 ## Tecnologias Utilizadas
 
